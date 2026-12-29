@@ -8,6 +8,8 @@ platforms: [linux, macos, windows]
 metadata:
   tags: [nodejs, express, sqlite, websockets, ngrok, cloudflared, trycloudflare, tunnel, laptop-closed, free-hosting, without-credit-card, no-signup, deploy, temporary, web-development]
   category: web-development
+category: web-development
+tags: [nodejs, express, sqlite, websockets, ngrok, cloudflared, trycloudflare, tunnel, laptop-closed, free-hosting, without-credit-card, no-signup, deploy, temporary, web-development]
 ---
 
 # Cloud `ngrok` & `trycloudflare` Replacement That Stays Online With Your Laptop Closed
